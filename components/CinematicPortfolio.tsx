@@ -60,6 +60,15 @@ const systems: {
   },
   {
     number: '03',
+    title: 'Bicha ma Bhetam',
+    metric: 'Fair middle, by road time',
+    copy: 'Meet in the middle in Kathmandu. A minimum enclosing circle finds the fair middle, then OSRM ride times rank nearby cafes and landmarks so the longest ride stays as short as it can be.',
+    stack: 'Leaflet · MapLibre GL · OpenStreetMap · OSRM',
+    href: '/apps/bicha-ma-bhetam',
+    linkLabel: 'App site ↗',
+  },
+  {
+    number: '04',
     title: 'UnSpoil',
     metric: 'Local-first Android',
     copy: 'Multi-currency manual budgeting—Nepal-friendly, local-first. Safe-to-spend, goals, and lending on the phone with no account and no bank login.',
@@ -68,7 +77,7 @@ const systems: {
     linkLabel: 'App site ↗',
   },
   {
-    number: '04',
+    number: '05',
     title: 'Pin To Top',
     metric: 'Open-source macOS',
     copy: 'Picture-in-picture for video calls on Mac. The call follows you into full-screen apps and every Space, on any display, from a free DMG or the source.',
@@ -77,7 +86,7 @@ const systems: {
     linkLabel: 'App site ↗',
   },
   {
-    number: '05',
+    number: '06',
     title: 'Grievance Desk',
     metric: 'One write, still explainable',
     copy: 'A desk for fictional complaints. CSV imports are staged, the deadline is five working days in Kathmandu, and the supervisor’s decision shares a transaction with the follow-up.',
@@ -85,14 +94,14 @@ const systems: {
     href: 'https://desk.bhattaraiabhishek.com.np',
   },
   {
-    number: '06',
+    number: '07',
     title: 'AI Content Engine',
     metric: '12 → 6 days',
     copy: 'Architected a GPT/Gemini and Slack workflow that turns raw documentation into structured courses.',
     stack: 'Python · GPT · Gemini · Slack API',
   },
   {
-    number: '07',
+    number: '08',
     title: 'Analytics Pipeline',
     metric: '50% accuracy gain',
     copy: 'Designed privacy-aware server-side conversion tracking and funnel analytics across millions of events.',
